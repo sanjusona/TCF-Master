@@ -1,0 +1,13 @@
+name = "tcf-sync"
+main = "worker.js"
+compatibility_date = "2025-06-01"
+
+# After you create the KV namespace in the Cloudflare dashboard
+# (Storage & Databases → KV → Create namespace), put its ID here
+# and deploy with:  npx wrangler deploy
+# If you deploy by pasting worker.js into the dashboard instead,
+# you add the binding in the dashboard (Settings → Bindings) and
+# can ignore this file.
+[[kv_namespaces]]
+binding = "TCF_KV"
+id = "REPLACE_WITH_YOUR_KV_NAMESPACE_ID"
